@@ -26,8 +26,9 @@
 }
 
 .section-heading{
-  max-width: 827px;
+  max-width: 1140px;
   text-align: center;
+  margin: 0 auto;
 }
 
 .section-heading h2{
@@ -50,7 +51,7 @@
 /* primary style */
 
 body {
-  background-color: blanchedalmond;
+  background-color: rgb(255, 255, 255);
 }
 
 header{
@@ -189,4 +190,69 @@ nav {
   font-weight: bold;
   color: #7e7c7c;
 
+}
+
+#skills{
+  padding-top: 130px;
+}
+
+.skills-container{
+  width: 71%;
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.skill-box {
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+#skills .skills-container .skill-box {
+  display: flex;
+  gap: 20px;
+}
+
+.skill-box {
+  width: 100%;
+  display: flex;
+  flex-direction: row;   /* 🔥 column → row */
+  gap: 20px;
+  justify-content: center;
+}
+
+.skill-card{
+  padding: 30px 20px;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  max-width: 267px;
+  box-shadow: 0 6px 50px 0 #00000027;
+  
+
+}
+
+.skill-card img{
+  max-width: 44px;
+  margin-bottom: 30px;
+  
+}
+
+.skill-card h3{
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #181818;
+  text-align: left;
+}
+
+.skill-card {
+  text-align: left;
+}
+
+.skill-card img {
+  display: block;
+  margin-bottom: 15px;
 }
